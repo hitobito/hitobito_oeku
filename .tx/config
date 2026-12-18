@@ -1,7 +1,7 @@
 [main]
 host = https://www.transifex.com
 
-[o:hitobito:p:hitobito_oeku:r:wagon]
+[o:hitobito:p:hitobito_oeku:r:d591375d2f7f6325301b9275dfeda3de]
 file_filter = config/locales/wagon.<lang>.yml
 source_file = config/locales/wagon.de.yml
 source_lang = de
