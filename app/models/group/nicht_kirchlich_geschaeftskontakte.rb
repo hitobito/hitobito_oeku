@@ -9,13 +9,33 @@ class Group::NichtKirchlichGeschaeftskontakte < ::Group
   ### ROLES
 
   class Medienverantwortliche < ::Role
+    self.basic_permissions_only = true
   end
 
   class Leistungsvereinbarung < ::Role
+    self.basic_permissions_only = true
   end
 
   class Journalist < ::Role
+    self.basic_permissions_only = true
   end
 
-  roles Medienverantwortliche, Leistungsvereinbarung, Journalist
+  class Geschaeftskontakt < ::Role
+    self.basic_permissions_only = true
+  end
+
+  class KirchlicheUmweltauditor < ::Role
+    self.basic_permissions_only = true
+  end
+
+  class KirchlicheUmweltberatende < ::Role
+    self.basic_permissions_only = true
+  end
+
+  roles Medienverantwortliche,
+    Leistungsvereinbarung,
+    Journalist,
+    Geschaeftskontakt,
+    KirchlicheUmweltauditor,
+    KirchlicheUmweltberatende
 end

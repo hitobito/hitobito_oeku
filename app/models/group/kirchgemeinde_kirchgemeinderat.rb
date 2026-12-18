@@ -9,11 +9,11 @@ class Group::KirchgemeindeKirchgemeinderat < ::Group
   ### ROLES
 
   class Kirchgemeinderatspraesident < ::Role
-    self.permissions = [:group_full]
+    self.basic_permissions_only = true
   end
 
   class Kirchgemeinderat < ::Role
-    self.permissions = [:group_read]
+    self.basic_permissions_only = true
   end
 
   roles Kirchgemeinderatspraesident, Kirchgemeinderat

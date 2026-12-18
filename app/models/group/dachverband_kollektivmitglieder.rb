@@ -9,6 +9,7 @@ class Group::DachverbandKollektivmitglieder < ::Group
   ### ROLES
 
   class Kollektivmitglied < ::Role
+    self.basic_permissions_only = true
   end
 
   roles Kollektivmitglied

@@ -9,6 +9,7 @@ class Group::DachverbandErstspendende < ::Group
   ### ROLES
 
   class Erstspender < ::Role
+    self.basic_permissions_only = true
   end
 
   roles Erstspender
