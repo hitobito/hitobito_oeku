@@ -11,10 +11,12 @@ class Group::DachverbandSchoepfungstheologie < ::Group
   ### ROLES
 
   class AutorSchZ < ::Role
+    self.basic_permissions_only = true
   end
 
-  class Oekuspiritualitaet < ::Role
+  class Oekospiritualitaet < ::Role
+    self.basic_permissions_only = true
   end
 
-  roles AutorSchZ, Oekuspiritualitaet
+  roles AutorSchZ, Oekospiritualitaet
 end

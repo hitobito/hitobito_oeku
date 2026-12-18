@@ -9,6 +9,7 @@ class Group::DachverbandEinzelmitglieder < ::Group
   ### ROLES
 
   class Einzelmitglied < ::Role
+    self.basic_permissions_only = true
   end
 
   roles Einzelmitglied

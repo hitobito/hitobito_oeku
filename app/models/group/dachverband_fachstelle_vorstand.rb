@@ -9,15 +9,15 @@ class Group::DachverbandFachstelleVorstand < ::Group
   ### ROLES
 
   class Administration < ::Role
-    self.permissions = [:layer_and_below_full, :approve_applications, :finance]
+    self.permissions = [:layer_and_below_full, :approve_applications]
   end
 
   class Quaestor < ::Role
-    self.permissions = [:layer_and_below_full, :approve_applications, :finance]
+    self.basic_permissions_only = true
   end
 
   class Revisor < ::Role
-    self.permissions = [:layer_and_below_full, :approve_applications, :finance]
+    self.basic_permissions_only = true
   end
 
   class Praesident < ::Role

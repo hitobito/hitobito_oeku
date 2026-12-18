@@ -9,15 +9,15 @@ class Group::KantonaleOrganisationSynode < ::Group
   ### ROLES
 
   class Synodalratspraesident < ::Role
-    self.permissions = [:group_read]
+    self.basic_permissions_only = true
   end
 
   class Synodalrat < ::Role
-    self.permissions = [:group_read]
+    self.basic_permissions_only = true
   end
 
   class Synodale < ::Role
-    self.permissions = [:group_read]
+    self.basic_permissions_only = true
   end
 
   roles Synodalratspraesident, Synodalrat, Synodale

@@ -13,46 +13,59 @@ class Group::Kirchgemeinde < ::Group
   ### ROLES
 
   class Sekretariat < ::Role
+    self.basic_permissions_only = true
   end
 
   class KirchlicheUmweltauditor < ::Role
+    self.basic_permissions_only = true
   end
 
   class KirchlicheUmweltberatende < ::Role
+    self.basic_permissions_only = true
   end
 
   class KirchlicheUmweltmanagementbeauftragte < ::Role
+    self.basic_permissions_only = true
   end
 
   class KirchlicheUmweltbeauftragte < ::Role
+    self.basic_permissions_only = true
   end
 
   class Sicherheitsbeauftragte < ::Role
+    self.basic_permissions_only = true
   end
 
   class Energieteamleitende < ::Role
+    self.basic_permissions_only = true
   end
 
   class Nachhaltigkeitsverantwortliche < ::Role
+    self.basic_permissions_only = true
   end
 
   class Pfarrer < ::Role
+    self.basic_permissions_only = true
   end
 
   class Diakon < ::Role
+    self.basic_permissions_only = true
   end
 
   class Pfarreileitende < ::Role
+    self.basic_permissions_only = true
   end
 
   class Katechet < ::Role
+    self.basic_permissions_only = true
   end
 
   class Medienverantwortliche < ::Role
+    self.basic_permissions_only = true
   end
 
   class Mitarbeitender < ::Role
-    self.permissions = [:layer_full]
+    self.basic_permissions_only = true
   end
 
   roles Sekretariat,

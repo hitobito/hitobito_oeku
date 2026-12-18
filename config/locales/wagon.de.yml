@@ -114,9 +114,9 @@ de:
         one: "Autor:in SchZ"
         other: "Autor:innen SchZ"
 
-      group/dachverband_schoepfungstheologie/oekuspiritualitaet:
-        one: "Oekuspiritualität"
-        other: "Oekuspiritualität"
+      group/dachverband_schoepfungstheologie/oekospiritualitaet:
+        one: "Ökospiritualität"
+        other: "Ökospiritualität"
 
       group/dachverband_gruener_guegel/zertifiziert:
         one: "Zertifiziert"
@@ -139,24 +139,24 @@ de:
         other: "Kirchliche Umweltauditor:innen"
 
       group/kirchlich/kirchliche_umweltberatende:
-        one: "Kirchliche:r Umweltberatende:r (KUB)"
-        other: "Kirchliche Umweltberatende (KUB)"
+        one: "KUB: Kirchliche:r Umweltberatende:r"
+        other: "KUB: Kirchliche Umweltberatende"
 
       group/kirchlich/kirchliche_umweltmanagementbeauftragte:
-        one: "Kirchliche:r Umweltmanagementbeauftragte:r (UMB)"
-        other: "Kirchliche Umweltmanagementbeauftragte (UMB)"
+        one: "UMB: Kirchliche:r Umweltmanagementbeauftragte:r"
+        other: "UMB: Kirchliche Umweltmanagementbeauftragte"
 
       group/kirchlich/kirchliche_umweltbeauftragte:
-        one: "Kirchliche:r Umweltbeauftragte:r (UB)"
-        other: "Kirchliche Umweltbeauftragte (UB)"
+        one: "UB: Kirchliche:r Umweltbeauftragte:r"
+        other: "UB: Kirchliche Umweltbeauftragte"
 
       group/kirchlich/sicherheitsbeauftragte:
-        one: "Sicherheitsbeauftragte:r (SiBe)"
-        other: "Sicherheitsbeauftragte (SiBe)"
+        one: "SiBe: Sicherheitsbeauftragte:r"
+        other: "SiBe: Sicherheitsbeauftragte"
 
       group/kirchlich/energieteamleitende:
-        one: "Energieteamleitende:r (ET)"
-        other: "Energieteamleitende (ET)"
+        one: "ETL: Energieteamleitende:r"
+        other: "ETL: Energieteamleitende"
 
       group/kirchlich/nachhaltigkeitsverantwortliche:
         one: "Nachhaltigkeitsverantwortliche:r"
@@ -199,24 +199,24 @@ de:
         other: "Kirchliche Umweltauditor:innen"
 
       group/kantonale_organisation/kirchliche_umweltberatende:
-        one: "Kirchliche:r Umweltberatende:r (KUB)"
-        other: "Kirchliche Umweltberatende (KUB)"
+        one: "KUB: Kirchliche:r Umweltberatende:r"
+        other: "KUB: Kirchliche Umweltberatende"
 
       group/kantonale_organisation/kirchliche_umweltmanagementbeauftragte:
-        one: "Kirchliche:r Umweltmanagementbeauftragte:r (UMB)"
-        other: "Kirchliche Umweltmanagementbeauftragte (UMB)"
+        one: "UMB: Kirchliche:r Umweltmanagementbeauftragte:r"
+        other: "UMB: Kirchliche Umweltmanagementbeauftragte"
 
       group/kantonale_organisation/kirchliche_umweltbeauftragte:
-        one: "Kirchliche:r Umweltbeauftragte:r (UB)"
-        other: "Kirchliche Umweltbeauftragte (UB)"
+        one: "UB: Kirchliche:r Umweltbeauftragte:r"
+        other: "UB: Kirchliche Umweltbeauftragte"
 
       group/kantonale_organisation/sicherheitsbeauftragte:
-        one: "Sicherheitsbeauftragte:r (SiBe)"
-        other: "Sicherheitsbeauftragte (SiBe)"
+        one: "SiBe: Sicherheitsbeauftragte:r"
+        other: "SiBe: Sicherheitsbeauftragte"
 
       group/kantonale_organisation/energieteamleitende:
-        one: "Energieteamleitende:r (ET)"
-        other: "Energieteamleitende (ET)"
+        one: "ETL: Energieteamleitende:r"
+        other: "ETL: Energieteamleitende"
 
       group/kantonale_organisation/nachhaltigkeitsverantwortliche:
         one: "Nachhaltigkeitsverantwortliche:r"
@@ -263,24 +263,24 @@ de:
         other: "Kirchliche Umweltauditor:innen"
 
       group/bistum/kirchliche_umweltberatende:
-        one: "Kirchliche:r Umweltberatende:r (KUB)"
-        other: "Kirchliche Umweltberatende (KUB)"
+        one: "KUB: Kirchliche:r Umweltberatende:r"
+        other: "KUB: Kirchliche Umweltberatende"
 
       group/bistum/kirchliche_umweltmanagementbeauftragte:
-        one: "Kirchliche:r Umweltmanagementbeauftragte:r (UMB)"
-        other: "Kirchliche Umweltmanagementbeauftragte (UMB)"
+        one: "UMB: Kirchliche:r Umweltmanagementbeauftragte:r"
+        other: "UMB: Kirchliche Umweltmanagementbeauftragte"
 
       group/bistum/kirchliche_umweltbeauftragte:
-        one: "Kirchliche:r Umweltbeauftragte:r (UB)"
-        other: "Kirchliche Umweltbeauftragte (UB)"
+        one: "UB: Kirchliche:r Umweltbeauftragte:r"
+        other: "UB: Kirchliche Umweltbeauftragte"
 
       group/bistum/sicherheitsbeauftragte:
-        one: "Sicherheitsbeauftragte:r (SiBe)"
-        other: "Sicherheitsbeauftragte (SiBe)"
+        one: "SiBe: Sicherheitsbeauftragte:r"
+        other: "SiBe: Sicherheitsbeauftragte"
 
       group/bistum/energieteamleitende:
-        one: "Energieteamleitende:r (ET)"
-        other: "Energieteamleitende (ET)"
+        one: "ETL: Energieteamleitende:r"
+        other: "ETL: Energieteamleitende"
 
       group/bistum/nachhaltigkeitsverantwortliche:
         one: "Nachhaltigkeitsverantwortliche:r"
@@ -323,24 +323,24 @@ de:
         other: "Kirchliche Umweltauditor:innen"
 
       group/kirchgemeinde/kirchliche_umweltberatende:
-        one: "Kirchliche:r Umweltberatende:r (KUB)"
-        other: "Kirchliche Umweltberatende (KUB)"
+        one: "KUB: Kirchliche:r Umweltberatende:r"
+        other: "KUB: Kirchliche Umweltberatende"
 
       group/kirchgemeinde/kirchliche_umweltmanagementbeauftragte:
-        one: "Kirchliche:r Umweltmanagementbeauftragte:r (UMB)"
-        other: "Kirchliche Umweltmanagementbeauftragte (UMB)"
+        one: "UMB: Kirchliche:r Umweltmanagementbeauftragte:r"
+        other: "UMB: Kirchliche Umweltmanagementbeauftragte"
 
       group/kirchgemeinde/kirchliche_umweltbeauftragte:
-        one: "Kirchliche:r Umweltbeauftragte:r (UB)"
-        other: "Kirchliche Umweltbeauftragte (UB)"
+        one: "UB: Kirchliche:r Umweltbeauftragte:r"
+        other: "UB: Kirchliche Umweltbeauftragte"
 
       group/kirchgemeinde/sicherheitsbeauftragte:
-        one: "Sicherheitsbeauftragte:r (SiBe)"
-        other: "Sicherheitsbeauftragte (SiBe)"
+        one: "SiBe: Sicherheitsbeauftragte:r"
+        other: "SiBe: Sicherheitsbeauftragte"
 
       group/kirchgemeinde/energieteamleitende:
-        one: "Energieteamleitende:r (ET)"
-        other: "Energieteamleitende (ET)"
+        one: "ETL: Energieteamleitende:r"
+        other: "ETL: Energieteamleitende"
 
       group/kirchgemeinde/nachhaltigkeitsverantwortliche:
         one: "Nachhaltigkeitsverantwortliche:r"
@@ -389,6 +389,18 @@ de:
       group/nicht_kirchlich_geschaeftskontakte/journalist:
         one: "Journalist:in"
         other: "Journalist:innen"
+
+      group/nicht_kirchlich_geschaeftskontakte/geschaeftskontakt:
+        one: "Geschäftskontakt"
+        other: "Geschäftskontakte"
+
+      group/nicht_kirchlich_geschaeftskontakte/kirchliche_umweltauditor:
+        one: "Kirchliche:r Umweltauditor:in"
+        other: "Kirchliche Umweltauditor:innen"
+
+      group/nicht_kirchlich_geschaeftskontakte/kirchliche_umweltberatende:
+        one: "KUB: Kirchliche:r Umweltberatende:r"
+        other: "KUB: Kirchliche Umweltberatende"
 
     attributes:
       person:

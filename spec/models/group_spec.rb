@@ -14,6 +14,15 @@ describe Group do
     group_type.role_types.to_h { |role| [role.name.demodulize.to_sym, role.permissions] }
   end
 
+  def privileged_roles_of(group_type)
+    group_type.role_types.reject(&:basic_permissions_only).map { _1.name.demodulize.to_sym }
+  end
+
+  def expect_basic_permissions_only(group_type)
+    expect(privileged_roles_of(group_type)).to be_empty
+    expect(group_type.role_types.flat_map(&:permissions)).to be_empty
+  end
+
   describe Group::Dachverband do
     it "has the expected child group types" do
       expect(described_class.possible_children).to eq [
@@ -27,19 +36,26 @@ describe Group do
         Group::NichtKirchlich
       ]
     end
+
+    it "grants finance to the Administrator:in" do
+      expect(permissions_of(described_class)).to eq(
+        Administrator: [:admin, :layer_and_below_full, :impersonation, :finance]
+      )
+    end
   end
 
   describe Group::DachverbandFachstelleVorstand do
-    it "has finance roles and read-only board roles" do
-      finance = [:layer_and_below_full, :approve_applications, :finance]
+    it "has an administration role, read-only board roles and basic finance roles" do
       expect(permissions_of(described_class)).to eq(
-        Administration: finance,
-        Quaestor: finance,
-        Revisor: finance,
+        Administration: [:layer_and_below_full, :approve_applications],
+        Quaestor: [],
+        Revisor: [],
         Praesident: [:group_read],
         Vizepraesident: [:group_read],
         Vorstandsmitglied: [:group_read]
       )
+      expect(privileged_roles_of(described_class))
+        .to eq [:Administration, :Praesident, :Vizepraesident, :Vorstandsmitglied]
     end
   end
 
@@ -52,7 +68,7 @@ describe Group do
 
   describe Group::DachverbandSchoepfungstheologie do
     it "has the theology roles" do
-      expect(permissions_of(described_class).keys).to eq [:AutorSchZ, :Oekuspiritualitaet]
+      expect(permissions_of(described_class).keys).to eq [:AutorSchZ, :Oekospiritualitaet]
     end
   end
 
@@ -62,35 +78,6 @@ describe Group do
         Group::KirchlichSynode, Group::KantonaleOrganisation, Group::Bistum
       ]
     end
-
-    it "grants layer_read to the Generalsekretär:in only" do
-      expect(permissions_of(described_class).reject { |_, p| p.empty? })
-        .to eq(Generalsekretaer: [:layer_read])
-    end
-  end
-
-  [Group::KirchlichSynode, Group::KantonaleOrganisationSynode].each do |synode|
-    describe synode do
-      it "grants group_read to all roles" do
-        expect(permissions_of(synode)).to eq(
-          Synodalratspraesident: [:group_read],
-          Synodalrat: [:group_read],
-          Synodale: [:group_read]
-        )
-      end
-    end
-  end
-
-  [Group::KantonaleOrganisation, Group::Bistum].each do |layer|
-    describe layer do
-      it "grants layer_full to the staff roles" do
-        expect(permissions_of(layer).reject { |_, p| p.empty? }).to eq(
-          Mitarbeitender: [:layer_full],
-          Administration: [:layer_full],
-          Generalsekretaer: [:layer_full]
-        )
-      end
-    end
   end
 
   describe Group::Kirchgemeinde do
@@ -98,22 +85,8 @@ describe Group do
       expect(described_class.possible_children).to eq [Group::KirchgemeindeKirchgemeinderat]
     end
 
-    it "grants layer_full to Mitarbeitende:r only" do
-      expect(permissions_of(described_class).reject { |_, p| p.empty? })
-        .to eq(Mitarbeitender: [:layer_full])
-    end
-
     it "has Katechet:in and Sekretariat roles" do
       expect(permissions_of(described_class).keys).to include(:Katechet, :Sekretariat)
-    end
-  end
-
-  describe Group::KirchgemeindeKirchgemeinderat do
-    it "has a president with group_full and members with group_read" do
-      expect(permissions_of(described_class)).to eq(
-        Kirchgemeinderatspraesident: [:group_full],
-        Kirchgemeinderat: [:group_read]
-      )
     end
   end
 
@@ -123,6 +96,37 @@ describe Group do
         Group::NichtKirchlichGeschaeftskontakte, Group::NichtKirchlich
       ]
       expect(described_class.role_types).to be_empty
+    end
+  end
+
+  describe Group::NichtKirchlichGeschaeftskontakte do
+    it "has the business contact roles" do
+      expect(permissions_of(described_class).keys).to eq [
+        :Medienverantwortliche, :Leistungsvereinbarung, :Journalist,
+        :Geschaeftskontakt, :KirchlicheUmweltauditor, :KirchlicheUmweltberatende
+      ]
+    end
+  end
+
+  [
+    Group::DachverbandEinzelmitglieder,
+    Group::DachverbandKollektivmitglieder,
+    Group::DachverbandErstspendende,
+    Group::DachverbandSchoepfungstheologie,
+    Group::DachverbandGruenerGuegel,
+    Group::Kirchlich,
+    Group::KirchlichSynode,
+    Group::KantonaleOrganisation,
+    Group::KantonaleOrganisationSynode,
+    Group::Kirchgemeinde,
+    Group::KirchgemeindeKirchgemeinderat,
+    Group::Bistum,
+    Group::NichtKirchlichGeschaeftskontakte
+  ].each do |group_type|
+    describe group_type do
+      it "has only roles with basic permissions" do
+        expect_basic_permissions_only(group_type)
+      end
     end
   end
 end

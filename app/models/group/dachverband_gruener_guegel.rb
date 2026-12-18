@@ -9,12 +9,15 @@ class Group::DachverbandGruenerGuegel < ::Group
   ### ROLES
 
   class Zertifiziert < ::Role
+    self.basic_permissions_only = true
   end
 
   class Aufnahmeprozess < ::Role
+    self.basic_permissions_only = true
   end
 
   class Rezertifiziert < ::Role
+    self.basic_permissions_only = true
   end
 
   roles Zertifiziert, Aufnahmeprozess, Rezertifiziert
