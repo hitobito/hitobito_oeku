@@ -1,3 +1,3 @@
 module HitobitoOeku
-  VERSION = "0.0.1"
+  VERSION = "2.11.23"
 end
